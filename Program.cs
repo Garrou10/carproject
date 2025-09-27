@@ -1,6 +1,6 @@
 ﻿using System;
 
-// 🏁 VG: Enum för motortyp
+
 public enum EngineType
 {
     Bensin,
@@ -11,41 +11,41 @@ public enum EngineType
 
 public class Car
 {
-    // 🚗 G: Fält (fields)
+   
     public string Brand;
     public string Color;
     public int MaxSpeed;
 
-    // ⚡ VG: Ytterligare fält
+   
     public int Horsepower;
     public EngineType MotorType;
 
-    // 📋 G: Metod – visar info
+    
     public void ShowInfo()
     {
         Console.WriteLine($"Märke: {Brand}");
         Console.WriteLine($"Färg: {Color}");
         Console.WriteLine($"Maxhastighet: {MaxSpeed} km/h");
         
-        // VG-info
+        
         Console.WriteLine($"Hästkrafter: {Horsepower} hk");
         Console.WriteLine($"Motortyp: {MotorType}");
         Console.WriteLine(new string('-', 30));
     }
 
-    // 🛣️ G: Körmetod
+   
     public void Drive()
     {
         Console.WriteLine("The car is driving...");
     }
 
-    // 📢 VG: Tutmetod
+   
     public void Honk()
     {
         Console.WriteLine("Beep beep!");
     }
 
-    // ⛽ VG: Bränsleinfo
+    
     public void Fuel()
     {
         string energySource = MotorType switch
@@ -59,7 +59,7 @@ public class Car
         Console.WriteLine($"Denna bil har {MotorType}-motor och tankas med {energySource}.");
     }
 
-    // 🏎️ VG: Jämför hastighet
+    
     public void IsFasterThan(Car otherCar)
     {
         if (MaxSpeed > otherCar.MaxSpeed)
